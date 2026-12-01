@@ -160,6 +160,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0054-spiral-matrix) |
+| [1518-water-bottles](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [1920-build-array-from-permutation](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -221,6 +222,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1512-number-of-good-pairs) |
+| [1518-water-bottles](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/2413-smallest-even-multiple) |
