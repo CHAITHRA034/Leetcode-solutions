@@ -50,6 +50,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1512-number-of-good-pairs) |
 | [1528-shuffle-string](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1528-shuffle-string) |
+| [1539-kth-missing-positive-number](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1816-truncate-sentence](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1816-truncate-sentence) |
 | [1920-build-array-from-permutation](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1920-build-array-from-permutation) |
@@ -100,6 +101,7 @@
 | [0493-reverse-pairs](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0875-koko-eating-bananas) |
+| [1539-kth-missing-positive-number](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1539-kth-missing-positive-number) |
 ## Sliding Window
 |  |
 | ------- |
