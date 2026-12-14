@@ -148,6 +148,7 @@
 | [0344-reverse-string](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0392-is-subsequence) |
+| [0415-add-strings](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0415-add-strings) |
 | [0500-keyboard-row](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0500-keyboard-row) |
 | [0680-valid-palindrome-ii](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0709-to-lower-case) |
@@ -169,6 +170,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0054-spiral-matrix) |
+| [0415-add-strings](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0415-add-strings) |
 | [1518-water-bottles](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [1920-build-array-from-permutation](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1920-build-array-from-permutation) |
@@ -228,6 +230,7 @@
 | [0066-plus-one](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0268-missing-number) |
+| [0415-add-strings](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0415-add-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/1512-number-of-good-pairs) |
