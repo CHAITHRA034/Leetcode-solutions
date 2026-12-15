@@ -13,6 +13,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
@@ -62,6 +63,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0016-3sum-closest) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0031-next-permutation) |
@@ -80,6 +82,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0016-3sum-closest) |
 | [0217-contains-duplicate](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0229-majority-element-ii) |
