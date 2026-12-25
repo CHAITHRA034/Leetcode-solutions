@@ -172,6 +172,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0500-keyboard-row](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0500-keyboard-row) |
+| [0516-longest-palindromic-subsequence](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
@@ -276,6 +277,7 @@
 | [0131-palindrome-partitioning](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0392-is-subsequence) |
+| [0516-longest-palindromic-subsequence](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0647-palindromic-substrings](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0647-palindromic-substrings) |
 ## Union-Find
 |  |
