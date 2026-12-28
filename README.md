@@ -175,6 +175,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0500-keyboard-row](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0500-keyboard-row) |
 | [0516-longest-palindromic-subsequence](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0516-longest-palindromic-subsequence) |
+| [0520-detect-capital](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/CHAITHRA034/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
